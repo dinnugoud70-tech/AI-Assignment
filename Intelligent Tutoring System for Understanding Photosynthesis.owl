@@ -1,0 +1,772 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://example.org/photosyn#PhotosynthesisSimpleOntology"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://example.org/photosyn#PhotosynthesisSimpleOntology">
+    <Prefix name="" IRI="http://example.org/photosyn#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal>Simplified ontology for photosynthesis tutoring: focused, connected, and Protégé-friendly.</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal>Photosynthesis ITS (simple)</Literal>
+    </Annotation>
+    <Declaration>
+        <Class abbreviatedIRI=":AssessmentAttempt"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Concept"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Hint"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":LearningResource"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Misconception"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Outcome"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Problem"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Student"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":aboutConcept"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":attemptedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":elicitsHint"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconception"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconceptionOnAttempt"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":forStudent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasHint"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasOutcome"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hintForConcept"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":recommendsResource"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":relatedToConcept"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI=":attemptTimestamp"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI=":correctAnswerPattern"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI=":difficultyLevel"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI=":masteryScore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Light"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Mis_PlantsFromSoil"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Outcome_Incorrect_Soil"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":R_PhotosynthesisText"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":H_ReactantsProducts"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Attempt_1_P_Reactants"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Outcome_Correct"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":P_ChloroplastLabel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Photosynthesis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":R_LightBasics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":CarbonFixation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ATP_NADPH"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":H_ChloroplastDiagram"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":CalvinCycle"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":LightReactions"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI=":teachesConcept"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Chloroplast"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Photosynthesis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Mis_PhotosynthesisLeavesOnly"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":Chlorophyll"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ChloroplastStructure"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+    </Declaration>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Problem"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":relatedToConcept"/>
+            <Class abbreviatedIRI=":Concept"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":forStudent"/>
+            <Class abbreviatedIRI=":Student"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":ATP_NADPH"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":AssessmentAttempt"/>
+        <NamedIndividual abbreviatedIRI=":Attempt_1_P_Reactants"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":CalvinCycle"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":CarbonFixation"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":Chlorophyll"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":ChloroplastStructure"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Hint"/>
+        <NamedIndividual abbreviatedIRI=":H_ChloroplastDiagram"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Hint"/>
+        <NamedIndividual abbreviatedIRI=":H_ReactantsProducts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":Light"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":LightReactions"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Misconception"/>
+        <NamedIndividual abbreviatedIRI=":Mis_PhotosynthesisLeavesOnly"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Misconception"/>
+        <NamedIndividual abbreviatedIRI=":Mis_PlantsFromSoil"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Outcome"/>
+        <NamedIndividual abbreviatedIRI=":Outcome_Correct"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Outcome"/>
+        <NamedIndividual abbreviatedIRI=":Outcome_Incorrect_Soil"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Problem"/>
+        <NamedIndividual abbreviatedIRI=":P_ChloroplastLabel"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Problem"/>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Concept"/>
+        <NamedIndividual abbreviatedIRI=":Photosynthesis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":LearningResource"/>
+        <NamedIndividual abbreviatedIRI=":R_LightBasics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":LearningResource"/>
+        <NamedIndividual abbreviatedIRI=":R_PhotosynthesisText"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Chloroplast"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Photosynthesis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Student"/>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":attemptedBy"/>
+        <NamedIndividual abbreviatedIRI=":Attempt_1_P_Reactants"/>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconceptionOnAttempt"/>
+        <NamedIndividual abbreviatedIRI=":Attempt_1_P_Reactants"/>
+        <NamedIndividual abbreviatedIRI=":Mis_PlantsFromSoil"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasOutcome"/>
+        <NamedIndividual abbreviatedIRI=":Attempt_1_P_Reactants"/>
+        <NamedIndividual abbreviatedIRI=":Outcome_Incorrect_Soil"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+        <NamedIndividual abbreviatedIRI=":CalvinCycle"/>
+        <NamedIndividual abbreviatedIRI=":ATP_NADPH"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+        <NamedIndividual abbreviatedIRI=":CalvinCycle"/>
+        <NamedIndividual abbreviatedIRI=":CarbonFixation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hintForConcept"/>
+        <NamedIndividual abbreviatedIRI=":H_ChloroplastDiagram"/>
+        <NamedIndividual abbreviatedIRI=":ChloroplastStructure"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hintForConcept"/>
+        <NamedIndividual abbreviatedIRI=":H_ReactantsProducts"/>
+        <NamedIndividual abbreviatedIRI=":Photosynthesis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+        <NamedIndividual abbreviatedIRI=":LightReactions"/>
+        <NamedIndividual abbreviatedIRI=":Chlorophyll"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+        <NamedIndividual abbreviatedIRI=":LightReactions"/>
+        <NamedIndividual abbreviatedIRI=":Light"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconception"/>
+        <NamedIndividual abbreviatedIRI=":P_ChloroplastLabel"/>
+        <NamedIndividual abbreviatedIRI=":Mis_PhotosynthesisLeavesOnly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasHint"/>
+        <NamedIndividual abbreviatedIRI=":P_ChloroplastLabel"/>
+        <NamedIndividual abbreviatedIRI=":H_ChloroplastDiagram"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":relatedToConcept"/>
+        <NamedIndividual abbreviatedIRI=":P_ChloroplastLabel"/>
+        <NamedIndividual abbreviatedIRI=":ChloroplastStructure"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconception"/>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+        <NamedIndividual abbreviatedIRI=":Mis_PlantsFromSoil"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasHint"/>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+        <NamedIndividual abbreviatedIRI=":H_ReactantsProducts"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":relatedToConcept"/>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+        <NamedIndividual abbreviatedIRI=":Photosynthesis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":aboutConcept"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Chloroplast"/>
+        <NamedIndividual abbreviatedIRI=":ChloroplastStructure"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":forStudent"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Chloroplast"/>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":aboutConcept"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Photosynthesis"/>
+        <NamedIndividual abbreviatedIRI=":Photosynthesis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":forStudent"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Photosynthesis"/>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":elicitsHint"/>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+        <NamedIndividual abbreviatedIRI=":H_ReactantsProducts"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":recommendsResource"/>
+        <NamedIndividual abbreviatedIRI=":Student_1"/>
+        <NamedIndividual abbreviatedIRI=":R_LightBasics"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI=":attemptTimestamp"/>
+        <NamedIndividual abbreviatedIRI=":Attempt_1_P_Reactants"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2025-11-10T09:00:00Z</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI=":difficultyLevel"/>
+        <NamedIndividual abbreviatedIRI=":P_ChloroplastLabel"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI=":correctAnswerPattern"/>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+        <Literal>CO2,H2O-&gt;O2,Glucose</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI=":difficultyLevel"/>
+        <NamedIndividual abbreviatedIRI=":P_ReactantsProducts"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI=":masteryScore"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Chloroplast"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">0.35</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI=":masteryScore"/>
+        <NamedIndividual abbreviatedIRI=":SKL_1_Photosynthesis"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">0.4</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":aboutConcept"/>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":attemptedBy"/>
+        <Class abbreviatedIRI=":AssessmentAttempt"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":elicitsHint"/>
+        <Class abbreviatedIRI=":Student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconception"/>
+        <Class abbreviatedIRI=":Problem"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconceptionOnAttempt"/>
+        <Class abbreviatedIRI=":AssessmentAttempt"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":forStudent"/>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasHint"/>
+        <Class abbreviatedIRI=":Problem"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasOutcome"/>
+        <Class abbreviatedIRI=":AssessmentAttempt"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+        <Class abbreviatedIRI=":Concept"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hintForConcept"/>
+        <Class abbreviatedIRI=":Hint"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":recommendsResource"/>
+        <Class abbreviatedIRI=":Student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":relatedToConcept"/>
+        <Class abbreviatedIRI=":Problem"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":aboutConcept"/>
+        <Class abbreviatedIRI=":Concept"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":attemptedBy"/>
+        <Class abbreviatedIRI=":Student"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":elicitsHint"/>
+        <Class abbreviatedIRI=":Hint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconception"/>
+        <Class abbreviatedIRI=":Misconception"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":elicitsMisconceptionOnAttempt"/>
+        <Class abbreviatedIRI=":Misconception"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":forStudent"/>
+        <Class abbreviatedIRI=":Student"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasHint"/>
+        <Class abbreviatedIRI=":Hint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasOutcome"/>
+        <Class abbreviatedIRI=":Outcome"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasPrerequisite"/>
+        <Class abbreviatedIRI=":Concept"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hintForConcept"/>
+        <Class abbreviatedIRI=":Concept"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":recommendsResource"/>
+        <Class abbreviatedIRI=":LearningResource"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":relatedToConcept"/>
+        <Class abbreviatedIRI=":Concept"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI=":attemptTimestamp"/>
+        <Class abbreviatedIRI=":AssessmentAttempt"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI=":correctAnswerPattern"/>
+        <Class abbreviatedIRI=":Problem"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI=":difficultyLevel"/>
+        <Class abbreviatedIRI=":Problem"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI=":masteryScore"/>
+        <Class abbreviatedIRI=":StudentKnowledgeLevel"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI=":attemptTimestamp"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI=":correctAnswerPattern"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI=":difficultyLevel"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI=":masteryScore"/>
+        <Datatype abbreviatedIRI="xsd:float"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:ATP_NADPH</AbbreviatedIRI>
+        <Literal>ATP and NADPH production</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:AssessmentAttempt</AbbreviatedIRI>
+        <Literal>AssessmentAttempt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Attempt_1_P_Reactants</AbbreviatedIRI>
+        <Literal>attempt1-reactants</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:CalvinCycle</AbbreviatedIRI>
+        <Literal>Calvin cycle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:CarbonFixation</AbbreviatedIRI>
+        <Literal>Carbon fixation (RuBisCO)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Chlorophyll</AbbreviatedIRI>
+        <Literal>Chlorophyll</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:ChloroplastStructure</AbbreviatedIRI>
+        <Literal>Chloroplast structure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Concept</AbbreviatedIRI>
+        <Literal>Concept</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:H_ChloroplastDiagram</AbbreviatedIRI>
+        <Literal>Hint: Thylakoid = light reactions, Stroma = Calvin cycle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:H_ReactantsProducts</AbbreviatedIRI>
+        <Literal>Hint: Think which molecules enter and leave the leaf (CO2 &amp; H2O in; O2 &amp; sugars out)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Hint</AbbreviatedIRI>
+        <Literal>Hint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:LearningResource</AbbreviatedIRI>
+        <Literal>LearningResource</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Light</AbbreviatedIRI>
+        <Literal>Light (photons)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:LightReactions</AbbreviatedIRI>
+        <Literal>Light-dependent reactions</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Mis_PhotosynthesisLeavesOnly</AbbreviatedIRI>
+        <Literal>Photosynthesis only in leaves</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Mis_PlantsFromSoil</AbbreviatedIRI>
+        <Literal>Plants get energy from soil</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Misconception</AbbreviatedIRI>
+        <Literal>Misconception</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Outcome</AbbreviatedIRI>
+        <Literal>Outcome</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Outcome_Correct</AbbreviatedIRI>
+        <Literal>Correct</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Outcome_Incorrect_Soil</AbbreviatedIRI>
+        <Literal>Incorrect_SoilEnergy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:P_ChloroplastLabel</AbbreviatedIRI>
+        <Literal>Label chloroplast parts</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:P_ReactantsProducts</AbbreviatedIRI>
+        <Literal>Reactants and products</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Photosynthesis</AbbreviatedIRI>
+        <Literal>Photosynthesis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Problem</AbbreviatedIRI>
+        <Literal>Problem</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI=":teachesConcept"/>
+        <AbbreviatedIRI>:R_LightBasics</AbbreviatedIRI>
+        <AbbreviatedIRI>:Light</AbbreviatedIRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:R_LightBasics</AbbreviatedIRI>
+        <Literal>Intro to light and pigments</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI=":teachesConcept"/>
+        <AbbreviatedIRI>:R_PhotosynthesisText</AbbreviatedIRI>
+        <AbbreviatedIRI>:Photosynthesis</AbbreviatedIRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:R_PhotosynthesisText</AbbreviatedIRI>
+        <Literal>Photosynthesis overview text</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Student</AbbreviatedIRI>
+        <Literal>Student</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:StudentKnowledgeLevel</AbbreviatedIRI>
+        <Literal>StudentKnowledgeLevel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:Student_1</AbbreviatedIRI>
+        <Literal>student_1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:aboutConcept</AbbreviatedIRI>
+        <Literal>aboutConcept</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:attemptTimestamp</AbbreviatedIRI>
+        <Literal>attemptTimestamp</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:attemptedBy</AbbreviatedIRI>
+        <Literal>attemptedBy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:correctAnswerPattern</AbbreviatedIRI>
+        <Literal>correctAnswerPattern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:difficultyLevel</AbbreviatedIRI>
+        <Literal>difficultyLevel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:elicitsHint</AbbreviatedIRI>
+        <Literal>elicitsHint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:elicitsMisconception</AbbreviatedIRI>
+        <Literal>elicitsMisconception</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:elicitsMisconceptionOnAttempt</AbbreviatedIRI>
+        <Literal>elicitsMisconceptionOnAttempt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:forStudent</AbbreviatedIRI>
+        <Literal>forStudent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:hasHint</AbbreviatedIRI>
+        <Literal>hasHint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:hasOutcome</AbbreviatedIRI>
+        <Literal>hasOutcome</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:hasPrerequisite</AbbreviatedIRI>
+        <Literal>hasPrerequisite</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:hintForConcept</AbbreviatedIRI>
+        <Literal>hintForConcept</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:masteryScore</AbbreviatedIRI>
+        <Literal>masteryScore</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:recommendsResource</AbbreviatedIRI>
+        <Literal>recommendsResource</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>:relatedToConcept</AbbreviatedIRI>
+        <Literal>relatedToConcept</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
